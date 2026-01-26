@@ -20,7 +20,6 @@
 ---
 
 ## 🔥 My Stats :
-[![GitHub Streak](https://streak-stats.demolab.com?user=ebrarfurat&theme=dark&hide_border=true)](https://git.io/streak-stats)  
 
 ![Ebrar's GitHub stats](https://github-readme-stats.vercel.app/api?username=ebrarfurat&show_icons=true&theme=radical)  
 
