@@ -20,37 +20,47 @@ I'm a final-year Computer Engineering student with a particular interest in Mach
 
 <!-- TECHNICAL STACK -->
 
+
 ## Technical Stack
 
 **Programming Languages**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,cs&theme=dark" alt="Programming Languages"/>
-</p>
+![Python](https://img.shields.io/badge/Python-21182F?style=for-the-badge&logo=python&logoColor=F5A9CB)
+![Java](https://img.shields.io/badge/Java-21182F?style=for-the-badge&logo=openjdk&logoColor=F5A9CB)
+![C](https://img.shields.io/badge/C-21182F?style=for-the-badge&logo=c&logoColor=F5A9CB)
+![C#](https://img.shields.io/badge/C%23-21182F?style=for-the-badge&logoColor=F5A9CB)
+![JavaScript](https://img.shields.io/badge/JavaScript-21182F?style=for-the-badge&logo=javascript&logoColor=F5A9CB)
+![SQL](https://img.shields.io/badge/SQL-21182F?style=for-the-badge)
 
 **Machine Learning & Data Science**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=sklearn,opencv&theme=dark" alt="Machine Learning"/>
-</p>
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-21182F?style=for-the-badge&logo=scikitlearn&logoColor=F5A9CB)
+![OpenCV](https://img.shields.io/badge/OpenCV-21182F?style=for-the-badge&logo=opencv&logoColor=F5A9CB)
+![NumPy](https://img.shields.io/badge/NumPy-21182F?style=for-the-badge&logo=numpy&logoColor=F5A9CB)
+![Pandas](https://img.shields.io/badge/Pandas-21182F?style=for-the-badge&logo=pandas&logoColor=F5A9CB)
+![XGBoost](https://img.shields.io/badge/XGBoost-21182F?style=for-the-badge)
+![Statsmodels](https://img.shields.io/badge/Statsmodels-21182F?style=for-the-badge)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-21182F?style=for-the-badge)
 
-![NumPy](https://img.shields.io/badge/NumPy-21182F?style=flat-square&logo=numpy&logoColor=F5A9CB)
-![Pandas](https://img.shields.io/badge/Pandas-21182F?style=flat-square&logo=pandas&logoColor=F5A9CB)
-![XGBoost](https://img.shields.io/badge/XGBoost-21182F?style=flat-square)
-![Statsmodels](https://img.shields.io/badge/Statsmodels-21182F?style=flat-square)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-21182F?style=flat-square)
+**Frameworks & Platforms**
 
-**Frameworks & Databases**
+![.NET](https://img.shields.io/badge/.NET-21182F?style=for-the-badge&logo=dotnet&logoColor=F5A9CB)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-21182F?style=for-the-badge&logo=dotnet&logoColor=F5A9CB)
+![React](https://img.shields.io/badge/React-21182F?style=for-the-badge&logo=react&logoColor=F5A9CB)
+![Unity](https://img.shields.io/badge/Unity-21182F?style=for-the-badge&logo=unity&logoColor=F5A9CB)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=dotnet,react,mysql,sqlite&theme=dark" alt="Frameworks and Databases"/>
-</p>
+**Databases**
 
-**Developer Tools**
+![MySQL](https://img.shields.io/badge/MySQL-21182F?style=for-the-badge&logo=mysql&logoColor=F5A9CB)
+![SQLite](https://img.shields.io/badge/SQLite-21182F?style=for-the-badge&logo=sqlite&logoColor=F5A9CB)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,visualstudio&theme=dark" alt="Developer Tools"/>
-</p>
+**Tools & Environments**
+
+![Git](https://img.shields.io/badge/Git-21182F?style=for-the-badge&logo=git&logoColor=F5A9CB)
+![GitHub](https://img.shields.io/badge/GitHub-21182F?style=for-the-badge&logo=github&logoColor=F5A9CB)
+![Linux](https://img.shields.io/badge/Linux-21182F?style=for-the-badge&logo=linux&logoColor=F5A9CB)
+![Jupyter Notebook](https://img.shields.io/badge/Jupyter_Notebook-21182F?style=for-the-badge&logo=jupyter&logoColor=F5A9CB)
+
 
 <!-- GITHUB STATISTICS -->
 
