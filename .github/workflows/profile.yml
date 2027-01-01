@@ -8,6 +8,8 @@ on:
 
 permissions:
   contents: write
+  issues: read
+  pull-requests: read
 
 jobs:
   update-profile:
@@ -20,24 +22,21 @@ jobs:
       - name: Create profile directory
         run: mkdir -p profile
 
-      
       - name: Generate GitHub statistics
-        uses: readme-tools/github-readme-stats-action@v1
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=ebrarfurat&show_icons=true&hide_rank=true&bg_color=161625&title_color=F5A9CB&text_color=E5E7EB&icon_color=C4B5FD&hide_border=true
+          options: '{"username":"ebrarfurat","show_icons":true,"hide_rank":true,"bg_color":"161625","title_color":"F5A9CB","text_color":"E5E7EB","icon_color":"C4B5FD","hide_border":true}'
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-
       - name: Generate language statistics
-        uses: readme-tools/github-readme-stats-action@v1
+        uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=ebrarfurat&layout=compact&langs_count=8&hide=jupyter%20notebook&bg_color=161625&title_color=F5A9CB&text_color=E5E7EB&hide_border=true
+          options: '{"username":"ebrarfurat","layout":"compact","langs_count":8,"hide":"Jupyter Notebook","bg_color":"161625","title_color":"F5A9CB","text_color":"E5E7EB","hide_border":true}'
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
-
 
       - name: Generate pink contribution animation
         uses: Platane/snk/svg-only@v3
