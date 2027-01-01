@@ -1,0 +1,55 @@
+
+name: Update GitHub Profile
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Create profile directory
+        run: mkdir -p profile
+
+      - name: Generate GitHub statistics
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: stats
+          options: username=ebrarfurat&show_icons=true&hide_rank=true&include_all_commits=true&bg_color=161625&title_color=F5A9CB&text_color=E5E7EB&icon_color=C4B5FD&hide_border=true
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate language statistics
+        uses: readme-tools/github-readme-stats-action@v1
+        with:
+          card: top-langs
+          options: username=ebrarfurat&layout=compact&langs_count=6&bg_color=161625&title_color=F5A9CB&text_color=E5E7EB&hide_border=true
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate pink contribution animation
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ebrarfurat
+          outputs: |
+            profile/snake-dark.svg?palette=github-dark&color_snake=#FBCFE8&color_dots=#161625,#39253E,#67405E,#A96089,#F5A9CB
+            profile/snake-light.svg?color_snake=#BE5286&color_dots=#EBEDF0,#FCE7F3,#F9A8D4,#EC4899,#BE185D
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Save generated files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git diff --cached --quiet || git commit -m "Update profile statistics and animation"
+          git push
