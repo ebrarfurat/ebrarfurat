@@ -34,9 +34,10 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: top-langs
-          options: username=ebrarfurat&layout=compact&langs_count=6&bg_color=161625&title_color=F5A9CB&text_color=E5E7EB&hide_border=true
+          options: username=ebrarfurat&layout=compact&langs_count=8&hide=jupyter%20notebook&bg_color=161625&title_color=F5A9CB&text_color=E5E7EB&hide_border=true
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+
 
       - name: Generate pink contribution animation
         uses: Platane/snk/svg-only@v3
