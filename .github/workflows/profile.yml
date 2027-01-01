@@ -20,13 +20,15 @@ jobs:
       - name: Create profile directory
         run: mkdir -p profile
 
+      
       - name: Generate GitHub statistics
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: stats
-          options: username=ebrarfurat&show_icons=true&hide_rank=true&include_all_commits=true&bg_color=161625&title_color=F5A9CB&text_color=E5E7EB&icon_color=C4B5FD&hide_border=true
+          options: username=ebrarfurat&show_icons=true&hide_rank=true&bg_color=161625&title_color=F5A9CB&text_color=E5E7EB&icon_color=C4B5FD&hide_border=true
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+
 
       - name: Generate language statistics
         uses: readme-tools/github-readme-stats-action@v1
